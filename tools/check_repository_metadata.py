@@ -24,7 +24,7 @@ LIFECYCLE = "public_repository"
 PUBLIC_REMOTE = "https://github.com/anulum/sc-nc-studio"
 PROFILE_SHA256 = "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c"
 STANDARD_SHA256 = "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
-LOCK_SHA256 = "b86d12c190a8d38493720f64561fc67d24608e8538082f5ce9a1ea77437a08de"
+LOCK_SHA256 = "5d06a37981156e52160d38452113047569ecf39d732932e4d772bab6cf9c0bca"
 MAX_INPUT_BYTES = 1_048_576
 #: The one record schema this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = ("sc_nc_studio.session.v1",)
